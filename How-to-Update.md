@@ -1,7 +1,7 @@
 
 # How to Update QualiGuide
 
-This guide is written for non-coders who need to keep the QualiGuide quiz data up to date on GitHub. It focuses on common changes such as editing application periods and adding or removing qualifications.
+This guide is written for non-coders who need to keep the QualiGuide guide data up to date on GitHub. It focuses on common changes such as editing application periods and adding or removing qualifications.
  
 ## 1) What you need
 - A GitHub account with permission to edit this repository.
