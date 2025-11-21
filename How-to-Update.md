@@ -65,9 +65,3 @@ If you want to see the quiz with your changes:
 1. From the repository root, click **Code** ▸ **Download ZIP**, then unzip locally.
 2. Open a terminal and run `python3 -m http.server 4173` inside the folder.
 3. Visit `http://localhost:4173/index.html` in your browser and click through a sample path to confirm the new dates or qualification appear.
- 
-Once ready, publish your updates to the GitHub wiki or keep this file linked there so others can follow the same steps.
-
-<!--EndFragment-->
-</body>
-</html>
